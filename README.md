@@ -1,5 +1,10 @@
 # GoreeCloud Suite
 
+| Document control | Value |
+| --- | --- |
+| Internal document revision | rev.1 |
+| Last edited | 2026-12-09T18:30:24+00:00 |
+
 **The public catalog of GoreeCloud's user-facing applications and services.**
 
 GoreeCloud is a privacy-first, self-hosted personal and family technology project, not a business. GoreeCloud Suite is the umbrella for its user-facing products. Individual products retain their own repositories, identities, release processes and licenses.
@@ -22,7 +27,7 @@ An entry identifies a public product or a publicly announced product name; it do
 | GoreeCloud Gallery | Photo and video browsing | [gallery](https://github.com/GoreeCloud/gallery) |
 | GoreeCloud GIFs | GIF and sticker discovery | [GIF](https://github.com/GoreeCloud/GIF) |
 | GoreeCloud GitHub Access | Repository browsing and management | [github-access](https://github.com/GoreeCloud/github-access) |
-| GoreeCloud Home | Home experience | Name only; public source unverified |
+| GoreeCloud Home | Local-first smart home and device automation | [home](https://github.com/GoreeCloud/home) |
 | GoreeCloud Index | Local content search and action palette | [index](https://github.com/GoreeCloud/index) |
 | GoreeCloud Keyboard | Android typing | [keyboard](https://github.com/GoreeCloud/keyboard) |
 | GoreeCloud Launcher | Android home screen | [launcher](https://github.com/GoreeCloud/launcher) |
@@ -30,7 +35,7 @@ An entry identifies a public product or a publicly announced product name; it do
 | GoreeCloud Mail | Email workspace | [mail](https://github.com/GoreeCloud/mail) |
 | GoreeCloud Memos | Quick notes and capture | [memos](https://github.com/GoreeCloud/memos) |
 | GoreeCloud Messenger | Personal and family messaging | [messenger](https://github.com/GoreeCloud/messenger) |
-| GoreeCloud Movies | Movie experience | Name only; public source unverified |
+| GoreeCloud Movies | Self-hosted personal video libraries and playback | [movies](https://github.com/GoreeCloud/movies) |
 | GoreeCloud Music | Music server and player | [music](https://github.com/GoreeCloud/music) |
 | GoreeCloud Notebook | Notebooks and connected knowledge | [notebook](https://github.com/GoreeCloud/notebook) |
 | GoreeCloud Notify | Notifications | [notify](https://github.com/GoreeCloud/notify) |
