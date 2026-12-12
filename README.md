@@ -2,8 +2,8 @@
 
 | Document control | Value |
 | --- | --- |
-| Internal document revision | rev.2 |
-| Last edited | 2026-12-12T15:46:06+00:00 |
+| Internal document revision | rev.3 |
+| Last edited | 2026-12-12T23:07:17+00:00 |
 
 **The public catalog of GoreeCloud's user-facing applications and services.**
 
