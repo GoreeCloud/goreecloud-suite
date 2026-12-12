@@ -2,8 +2,8 @@
 
 | Document control | Value |
 | --- | --- |
-| Internal document revision | rev.1 |
-| Last edited | 2026-12-09T18:30:24+00:00 |
+| Internal document revision | rev.2 |
+| Last edited | 2026-12-12T23:05:05+00:00 |
 
 **The public catalog of GoreeCloud's user-facing applications and services.**
 
@@ -16,7 +16,7 @@ An entry identifies a public product or a publicly announced product name; it do
 | Product | Purpose | Public source |
 | --- | --- | --- |
 | GoreeCloud AI | AI assistance and workspace | [AI](https://github.com/GoreeCloud/AI) |
-| GoreeCloud App Store | Application discovery and distribution | [app-store](https://github.com/GoreeCloud/app-store) |
+| GoreeCloud App Store | Application discovery and distribution | Source repository deleted (2026-12-12) |
 | GoreeCloud Boards | Visual collections and inspiration | [boards](https://github.com/GoreeCloud/boards) |
 | GoreeCloud Calendar | Calendars and events | [calendar](https://github.com/GoreeCloud/calendar) |
 | GoreeCloud Cameras | Camera and recording management | [cameras](https://github.com/GoreeCloud/cameras) |
