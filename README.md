@@ -2,8 +2,8 @@
 
 | Document control | Value |
 | --- | --- |
-| Internal document revision | rev.2 |
-| Last edited | 2026-12-12T23:05:05+00:00 |
+| Internal document revision | rev.3 |
+| Last edited | 2026-12-26T09:29:39+00:00 |
 
 **The public catalog of GoreeCloud's user-facing applications and services.**
 
@@ -42,6 +42,7 @@ An entry identifies a public product or a publicly announced product name; it do
 | GoreeCloud OpenCloud Enhancements | OpenCloud user client and enhancements | [opencloud](https://github.com/GoreeCloud/opencloud) |
 | GoreeCloud Search | Search and discovery | [search](https://github.com/GoreeCloud/search) |
 | GoreeCloud Teams | Communication and collaboration | [teams](https://github.com/GoreeCloud/teams) |
+| GoreeCloud Terminal | Terminal and SSH for Android, then Linux | [terminal](https://github.com/GoreeCloud/terminal) |
 | GoreeCloud Vault | Credential management | [vault](https://github.com/GoreeCloud/vault) |
 | NTFY | Notification clients | [ntfy](https://github.com/GoreeCloud/ntfy) |
 
